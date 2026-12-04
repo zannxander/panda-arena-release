@@ -10,12 +10,12 @@ Download the latest version from:
 
 https://github.com/zannxander/panda-arena-release/releases/latest
 
-Latest version: `0.8.3`
+Latest version: `0.8.6`
 
-Version 0.8.3 includes the accumulated 0.8.0–0.8.2 client updates, the currently
-implemented CT-P11 previews (100 base cards / 162 printings), SP001–SP018,
-additional parallel artwork identities, deck-search improvements, and card-rule
-and effect-window corrections. See the release notes for compatibility details.
+Version 0.8.6 includes the previously locally exported 0.8.4–0.8.5 promo-card,
+changing-partner artwork support and banlist updates, plus fixes for Matsuda
+Jinpei, disguise/trigger ordering, case-color requirements, card visibility and
+cloud-deck dates. See the release notes for downloads and compatibility details.
 
 Current release targets:
 
